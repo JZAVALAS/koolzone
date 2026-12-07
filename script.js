@@ -490,21 +490,21 @@ var PRODUCTOS = [
       "fotos/productos/41.3.DJI-Mic-Mini.jpg",
     ],
   },
-  {
-    nombre:
-      "⚙️🔥Mini Amoladora Rotativa Jangklife – Kit Completo Para Diy🔥⚙️",
-    precio: "129.99",
-    precioAntes: "149.99",
-    categoria: "Accesorios",
-    imagenes: [
-      "fotos/productos/40.Mini-amoladora.jpg",
-      "fotos/productos/40.2.Mini-amoladora.jpg",
-      "fotos/productos/40.3.Mini-amoladora.jpg",
-      "fotos/productos/40.4.Mini-amoladora.jpg",
-      "fotos/productos/40.5.Mini-amoladora.jpg",
-      "fotos/productos/40.6.Mini-amoladora.jpg",
-    ],
-  },
+  // {
+  //   nombre:
+  //     "⚙️🔥Mini Amoladora Rotativa Jangklife – Kit Completo Para Diy🔥⚙️",
+  //   precio: "129.99",
+  //   precioAntes: "149.99",
+  //   categoria: "Accesorios",
+  //   imagenes: [
+  //     "fotos/productos/40.Mini-amoladora.jpg",
+  //     "fotos/productos/40.2.Mini-amoladora.jpg",
+  //     "fotos/productos/40.3.Mini-amoladora.jpg",
+  //     "fotos/productos/40.4.Mini-amoladora.jpg",
+  //     "fotos/productos/40.5.Mini-amoladora.jpg",
+  //     "fotos/productos/40.6.Mini-amoladora.jpg",
+  //   ],
+  // },
   {
     nombre: "📷Protectores de Pantalla y Lente para GoPro Hero 5/6/7",
     precio: "9.99",
