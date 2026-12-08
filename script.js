@@ -24,17 +24,17 @@ var PRODUCTOS = [
       "fotos/productos/96.5.Jaula-para-celular.jpg",
     ]
   },
-  {
-    nombre: "🎙️Set DJI Mic Mini Doble Tipo-C (2TX + 1RX)📱✨",
-    precio: "349.99",
-    precioAntes: "399.99",
-    categoria: "Accesorios",
-    imagenes: [
-      "fotos/productos/95.Dji-mic-mini-2microfonos-receptor-para-celular.jpg",
-      "fotos/productos/95.2.Dji-mic-mini-2microfonos-receptor-para-celular.jpg",
-      "fotos/productos/95.3.Dji-mic-mini-2microfonos-receptor-para-celular.jpg",
-    ]
-  },
+  // {
+  //   nombre: "🎙️Set DJI Mic Mini Doble Tipo-C (2TX + 1RX)📱✨",
+  //   precio: "349.99",
+  //   precioAntes: "399.99",
+  //   categoria: "Accesorios",
+  //   imagenes: [
+  //     "fotos/productos/95.Dji-mic-mini-2microfonos-receptor-para-celular.jpg",
+  //     "fotos/productos/95.2.Dji-mic-mini-2microfonos-receptor-para-celular.jpg",
+  //     "fotos/productos/95.3.Dji-mic-mini-2microfonos-receptor-para-celular.jpg",
+  //   ]
+  // },
   {
     nombre: "🔦Lámpara LED de Trabajo 18V + Batería 6.0Ah y Cargador💡🛠️",
     precio: "149.99",
@@ -63,18 +63,18 @@ var PRODUCTOS = [
       "fotos/productos/91.7.Estuche-de-carga-GOPRO-9-a-la-13.jpg",
     ]
   },
-  {
-    nombre: "🎙️DJI Mic Mini (1TX + 1RX) - solo para celular 📱✨",
-    precio: "289.99",
-    precioAntes: "329.99",
-    categoria: "Accesorios",
-    imagenes: [
-      "fotos/productos/90.dji-mic-mini-(1Tx-+-1Rx).jpg",
-      "fotos/productos/90.2.dji-mic-mini-(1Tx-+-1Rx).jpg",
-      "fotos/productos/90.3.dji-mic-mini-(1Tx-+-1Rx).jpg",
-      "fotos/productos/90.4.dji-mic-mini-(1Tx-+-1Rx).jpg",
-    ]
-  },
+  // {
+  //   nombre: "🎙️DJI Mic Mini (1TX + 1RX) - solo para celular 📱✨",
+  //   precio: "289.99",
+  //   precioAntes: "329.99",
+  //   categoria: "Accesorios",
+  //   imagenes: [
+  //     "fotos/productos/90.dji-mic-mini-(1Tx-+-1Rx).jpg",
+  //     "fotos/productos/90.2.dji-mic-mini-(1Tx-+-1Rx).jpg",
+  //     "fotos/productos/90.3.dji-mic-mini-(1Tx-+-1Rx).jpg",
+  //     "fotos/productos/90.4.dji-mic-mini-(1Tx-+-1Rx).jpg",
+  //   ]
+  // },
   {
     nombre: "💡📸Luz LED RGB de Video W140 (2500K-9000K)🌈",
     precio: "119.99",
