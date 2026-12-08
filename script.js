@@ -217,17 +217,17 @@ var PRODUCTOS = [
       "fotos/productos/76.6.Asa-para-camara-o-jaula.jpg",
     ]
   },
-  {
-    nombre: "🎙️DJI Mic Mini 2 - Receptor tipo C (1TX + 1RX + Estuche de Carga)",
-    precio: "279.99",
-    precioAntes: "349.99",
-    categoria: "Video y Audio",
-    imagenes: [
-      "fotos/productos/75.dji-mic-mini-2.jpg",
-      "fotos/productos/75.2.dji-mic-mini-2.jpg",
-      "fotos/productos/75.3.dji-mic-mini-2.jpg",
-    ]
-  },
+  // {
+  //   nombre: "🎙️DJI Mic Mini 2 - Receptor tipo C (1TX + 1RX + Estuche de Carga)",
+  //   precio: "279.99",
+  //   precioAntes: "349.99",
+  //   categoria: "Video y Audio",
+  //   imagenes: [
+  //     "fotos/productos/75.dji-mic-mini-2.jpg",
+  //     "fotos/productos/75.2.dji-mic-mini-2.jpg",
+  //     "fotos/productos/75.3.dji-mic-mini-2.jpg",
+  //   ]
+  // },
   {
     nombre: "🛡️🎥Kit de Protección para Insta360 X4/X5 (Lentes + Pantalla)",
     precio: "69.99",
@@ -480,7 +480,7 @@ var PRODUCTOS = [
   },
   {
     nombre: "🎤 DJI Mic Mini – Micrófono Inalámbrico Profesional",
-    precio: "529.99",
+    precio: "479.99",
     precioAntes: "559.99",
     categoria: "Video y Audio",
     masVendido: true, // ◄── AGREGA ESTA LÍNEA en tus 3 productos elegidos
