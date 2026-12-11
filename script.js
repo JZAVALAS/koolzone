@@ -12,6 +12,16 @@ let categoriaActiva = "Todos";
 // He conservado tu base de datos tal cual la proveíste.
 var PRODUCTOS = [
   {
+    nombre: "🎙️DJI Mic Mini Doble (2TX + 1RX Tipo-C)📱✨",
+    precio: "349.99",
+    precioAntes: "399.99",
+    categoria: "Accesorios",
+    imagenes: [
+      "fotos/productos/97.dji-mic-mini-(2Tx+1Rx)-para-celular.jpg",
+      "fotos/productos/97.2.dji-mic-mini-(2Tx+1Rx)-para-celular.jpg",
+    ]
+  },
+  {
     nombre: "🎥 Jaula Rig Estabilizadora de Aluminio para Celular 🎬📱",
     precio: "249.99",
     precioAntes: "299.99",
