@@ -12,6 +12,19 @@ let categoriaActiva = "Todos";
 // He conservado tu base de datos tal cual la proveíste.
 var PRODUCTOS = [
   {
+    nombre: "💡Panel de Luz LED de Estudio + Trípode 1.60m y Soporte Celular📸🎬",
+    precio: "199.99",
+    precioAntes: "249.99",
+    categoria: "Accesorios",
+    imagenes: [
+      "fotos/productos/98.kit-de-luz-led.jpg",
+      "fotos/productos/98.2.kit-de-luz-led.jpg",
+      "fotos/productos/98.3.kit-de-luz-led.jpg",
+      "fotos/productos/98.4.kit-de-luz-led.jpg",
+      "fotos/productos/98.5.kit-de-luz-led.jpg",
+    ]
+  },
+  {
     nombre: "🎙️DJI Mic Mini Doble (2TX + 1RX Tipo-C)📱✨",
     precio: "349.99",
     precioAntes: "399.99",
