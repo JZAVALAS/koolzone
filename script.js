@@ -12,6 +12,18 @@ let categoriaActiva = "Todos";
 // He conservado tu base de datos tal cual la proveíste.
 var PRODUCTOS = [
   {
+    nombre: "📎Clip Universal con Rosca 1/4'' para Luz LED, Celular y Laptop💡📱",
+    precio: "39.99",
+    precioAntes: "49.99",
+    categoria: "Accesorios",
+    imagenes: [
+      "fotos/productos/99.Clip-universal-para-luz.jpg",
+      "fotos/productos/99.2.Clip-universal-para-luz.jpg",
+      "fotos/productos/99.3.Clip-universal-para-luz.jpg",
+      "fotos/productos/99.4.Clip-universal-para-luz.jpg",
+    ]
+  },
+  {
     nombre: "💡Panel de Luz LED de Estudio + Trípode 1.60m y Soporte Celular📸🎬",
     precio: "199.99",
     precioAntes: "249.99",
