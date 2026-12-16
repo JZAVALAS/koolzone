@@ -12,6 +12,19 @@ let categoriaActiva = "Todos";
 // He conservado tu base de datos tal cual la proveíste.
 var PRODUCTOS = [
   {
+    nombre: "🦾Mini Brazo Magico Metálico 360° para GoPro y Cámaras de Acción🏍️📸",
+    precio: "29.99",
+    precioAntes: "39.99",
+    categoria: "Accesorios",
+    imagenes: [
+      "fotos/productos/100.Mini-Brazo-Magico.jpg",
+      "fotos/productos/100.2.Mini-Brazo-Magico.jpg",
+      "fotos/productos/100.3.Mini-Brazo-Magico.jpg",
+      "fotos/productos/100.4.Mini-Brazo-Magico.jpg",
+      "fotos/productos/100.5.Mini-Brazo-Magico.jpg",
+    ]
+  },
+  {
     nombre: "📎Clip Universal con Rosca 1/4'' para Luz LED, Celular y Laptop💡📱",
     precio: "39.99",
     precioAntes: "49.99",
